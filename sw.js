@@ -1,5 +1,7 @@
 /* GTA Vaksdal offline asset cache. Scoped to the Pages project path. */
-const VERSION='gta-vaksdal-offline-v1';
+// __BUILD__ is replaced by tools/build-pages.mjs with a hash of all files, so every
+// release gets its own cache; without that, returning players would stay on the old game.
+const VERSION='gta-vaksdal-offline-eecb9c239b28';
 const CORE=['./','./index.html','./terrain-preview.html','./offline-assets.json'];
 const appBase=new URL('./',self.location.href);
 const appUrl=path=>new URL(path,appBase).href;
@@ -12,7 +14,7 @@ self.addEventListener('install',event=>event.waitUntil((async()=>{
   const unique=[...new Set([...CORE,...files])];
   // Batch large assets to avoid overwhelming mobile browsers.
   for(let i=0;i<unique.length;i+=5){
-    await cache.addAll(unique.slice(i,i+5).map(appUrl));
+    await cache.addAll(unique.slice(i,i+5).map(f=>new Request(appUrl(f),{cache:'no-cache'}))) /* never store a stale HTTP-cached page */;
   }
   await self.skipWaiting();
 })()));
