@@ -1,7 +1,7 @@
 /* GTA Vaksdal offline asset cache. Scoped to the Pages project path. */
 // __BUILD__ is replaced by tools/build-pages.mjs with a hash of all files, so every
 // release gets its own cache; without that, returning players would stay on the old game.
-const VERSION='gta-vaksdal-offline-eecb9c239b28';
+const VERSION='gta-vaksdal-offline-69f0139e1c2f';
 const CORE=['./','./index.html','./terrain-preview.html','./offline-assets.json'];
 const appBase=new URL('./',self.location.href);
 const appUrl=path=>new URL(path,appBase).href;
