@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="manifest" href="./manifest.webmanifest">
+<meta name="theme-color" content="#101b2b">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>GTA Vaksdal v5.0</title>
@@ -192,5 +194,22 @@ button:hover {
 </div>
 <div id="crosshair" style="display:none;pointer-events:none;position:fixed;left:50%;top:50%;transform:translate(-50%,-50%);color:white;font:bold 28px Arial;text-shadow:0 0 5px black;z-index:20">+</div>
 
+<script>
+if('serviceWorker' in navigator){
+  const note=document.createElement('div');
+  note.id='offlineState';
+  note.style.cssText='position:fixed;bottom:12px;left:12px;z-index:9999;padding:8px 12px;max-width:calc(100vw - 24px);background:#101820eb;color:white;border-radius:9px;font:12px Arial;pointer-events:none';
+  note.textContent='Saving GTA Vaksdal for offline play...';
+  document.body.append(note);
+  navigator.serviceWorker.register('./sw.js',{scope:'./'}).then(reg=>{
+    const setReady=()=>{if(navigator.serviceWorker.controller||reg.active){note.textContent='Offline game saved on this device';setTimeout(()=>note.remove(),14000);}};
+    setReady();
+    navigator.serviceWorker.addEventListener('controllerchange',setReady);
+    if(reg.installing){
+      reg.installing.addEventListener('statechange',()=>{if(reg.installing?.state==='redundant')note.textContent='Offline save failed — retry with Wi-Fi';setReady()});
+    }
+  }).catch(()=>{note.textContent='Offline saving unavailable in this browser';});
+}
+</script>
 </body>
 </html>
