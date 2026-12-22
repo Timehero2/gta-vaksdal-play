@@ -1,0 +1,38 @@
+{
+  "bench.glb": {
+    "sourceBytes": 7344,
+    "optimisedBytes": 4132
+  },
+  "bicycle_parking.glb": {
+    "sourceBytes": 43908,
+    "optimisedBytes": 12852
+  },
+  "bollard.glb": {
+    "sourceBytes": 6760,
+    "optimisedBytes": 3984
+  },
+  "bus_shelter.glb": {
+    "sourceBytes": 16172,
+    "optimisedBytes": 6104
+  },
+  "bus_stop.glb": {
+    "sourceBytes": 10044,
+    "optimisedBytes": 6420
+  },
+  "picnic_table.glb": {
+    "sourceBytes": 9072,
+    "optimisedBytes": 5068
+  },
+  "post_box.glb": {
+    "sourceBytes": 8092,
+    "optimisedBytes": 5140
+  },
+  "power_pole.glb": {
+    "sourceBytes": 15572,
+    "optimisedBytes": 6380
+  },
+  "recycling.glb": {
+    "sourceBytes": 10828,
+    "optimisedBytes": 6884
+  }
+}
