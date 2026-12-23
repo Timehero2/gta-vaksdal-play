@@ -1,0 +1,58 @@
+{
+  "board": {
+    "source": "Poly Haven white_planks_clean",
+    "url": "https://polyhaven.com/a/white_planks_clean",
+    "licence": "CC0 1.0",
+    "metres": 1.8,
+    "kb1k": 42,
+    "kb2k": 401
+  },
+  "lap": {
+    "source": "Poly Haven exterior_wall_cladding_03",
+    "url": "https://polyhaven.com/a/exterior_wall_cladding_03",
+    "licence": "CC0 1.0",
+    "metres": 2,
+    "kb1k": 176,
+    "kb2k": 644
+  },
+  "tile": {
+    "source": "Poly Haven grey_roof_tiles",
+    "url": "https://polyhaven.com/a/grey_roof_tiles",
+    "licence": "CC0 1.0",
+    "metres": 3,
+    "kb1k": 381,
+    "kb2k": 1137
+  },
+  "slate": {
+    "source": "Poly Haven grey_roof_tiles_02",
+    "url": "https://polyhaven.com/a/grey_roof_tiles_02",
+    "licence": "CC0 1.0",
+    "metres": 1.5,
+    "kb1k": 282,
+    "kb2k": 1007
+  },
+  "sheet": {
+    "source": "Poly Haven box_profile_metal_sheet",
+    "url": "https://polyhaven.com/a/box_profile_metal_sheet",
+    "licence": "CC0 1.0",
+    "metres": 2,
+    "kb1k": 75,
+    "kb2k": 483
+  },
+  "plaster": {
+    "source": "Poly Haven concrete_wall_007",
+    "url": "https://polyhaven.com/a/concrete_wall_007",
+    "licence": "CC0 1.0",
+    "metres": 2.2,
+    "kb1k": 187,
+    "kb2k": 1090
+  },
+  "asphalt": {
+    "source": "Poly Haven asphalt_04",
+    "url": "https://polyhaven.com/a/asphalt_04",
+    "licence": "CC0 1.0",
+    "metres": 4,
+    "kb1k": 489,
+    "kb2k": 2543
+  }
+}
